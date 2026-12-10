@@ -1,0 +1,7 @@
+function sayHello() {
+
+    alert("Congratulations! 🎉");
+
+    alert("You have successfully created your first website!");
+
+}
